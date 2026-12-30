@@ -99,7 +99,7 @@ Berikut ini beberapa tampilan Sistem Keuangan Kelas yang berjalan di CLI.
 
 Dikembangkan oleh **Ardi**
 
-- :email: **Email:** [hardipuji19@email.com](mailto:hardipuji19@email.com)
+- :email: **Email:** [ardipuji.dev@email.com](mailto:ardipuji.dev@email.com)
 - :link: **GitHub:** [@ardipuji](https://github.com/ardipuji)
 
 ---
